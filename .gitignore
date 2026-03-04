@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Project specific
+data/raw/*.csv
+data/processed/*.csv
+outputs/models/
+outputs/predictions/
+reports/figures/
+*.docx
+!Project 1 Toronto Housing Regression Spec.docx
